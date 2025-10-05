@@ -10,22 +10,6 @@ a2 = 150
 a3 = 150
 
 # -------------------
-# Numeric FK (unchanged): for verification/printing
-# -------------------
-# def forward_kinematics(the1, the2, the3, a1_param=None, a2_param=None, a3_param=None):
-#     """
-#     Calculate end-effector position from joint angles (in radians) - NUMPY
-#     """
-#     a1_val = a1_param if a1_param is not None else a1
-#     a2_val = a2_param if a2_param is not None else a2
-#     a3_val = a3_param if a3_param is not None else a3
-
-#     Px = np.cos(the1) * (a3_val * np.cos(the3) + a2_val * np.sin(the2) + 90)
-#     Py = np.sin(the1) * (a3_val * np.cos(the3) + a2_val * np.sin(the2) + 90)
-#     Pz = a1_val + a2_val * np.cos(the2) - a3_val * np.sin(the3) - z_offset
-#     return Px, Py, Pz
-
-# -------------------
 # SymPy FK matrices (matches your MATLAB H01/H12/H23)
 # -------------------
 def forward_kinematics(theta1, theta2, theta3,
