@@ -1,0 +1,233 @@
+media/anirudh97/Windows-SSD/Users/aniru/Downloads/Projects_and_Assignments_ASU/RAS/lab_4$ uv run run_simulation.py
+
+============================================================
+Test 1
+============================================================
+
+Input Joint Angles:
+  Theta1 = 0°
+  Theta2 = 0°
+  Theta3 = 0°
+
+Forward Kinematics Result:
+  Position (mm): (240, 0, 150)
+  Position (raw): (240.000000, 0.000000, 150.000000)
+
+Sending to robot: move_to_j(0, 0, 0)
+
+Robot Feedback:
+  Actual Position (mm): (240.6435546875, 0.0, 150.10296630859375, 0.0)
+  Actual Joints (deg): (0.00, 0.00, 0.00, 0.00)
+Target: (240.643555, 0.000000, 150.102966 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = 0.000°
+  Theta2 = 0.246°
+  Theta3 = -0.040°
+
+Joint Error vs Robot: 0.2490°
+
+============================================================
+
+
+============================================================
+Test 2
+============================================================
+
+Input Joint Angles:
+  Theta1 = 90°
+  Theta2 = 20°
+  Theta3 = 30°
+
+Forward Kinematics Result:
+  Position (mm): (0, 271, 65)
+  Position (raw): (0.000000, 271.206832, 65.953893)
+
+Sending to robot: move_to_j(90, 20, 30)
+
+Robot Feedback:
+  Actual Position (mm): (-1.1893876944668591e-05, 272.1001892089844, 67.74817657470703, 90.0)
+  Actual Joints (deg): (90.00, 20.00, 30.00, 0.00)
+Target: (-0.000012, 272.100189, 67.748177 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = 90.000°
+  Theta2 = 19.957°
+  Theta3 = 29.228°
+
+Joint Error vs Robot: 0.7728°
+
+============================================================
+
+
+============================================================
+Test 3
+============================================================
+
+Input Joint Angles:
+  Theta1 = -2°
+  Theta2 = 25°
+  Theta3 = 23°
+
+Forward Kinematics Result:
+  Position (mm): (291, -10, 77)
+  Position (raw): (291.290913, -10.172103, 77.336499)
+
+Sending to robot: move_to_j(-2, 25, 23)
+
+Robot Feedback:
+  Actual Position (mm): (292.0399169921875, -10.198259353637695, 78.21188354492188, -2.0)
+  Actual Joints (deg): (-2.00, 25.00, 23.00, 0.00)
+Target: (292.039917, -10.198259, 78.211884 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = -2.000°
+  Theta2 = 25.135°
+  Theta3 = 22.575°
+
+Joint Error vs Robot: 0.4453°
+
+============================================================
+
+
+============================================================
+Test 4
+============================================================
+
+Input Joint Angles:
+  Theta1 = 31°
+  Theta2 = 52°
+  Theta3 = 42°
+
+Forward Kinematics Result:
+  Position (mm): (274, 164, -8)
+  Position (raw): (274.013531, 164.643940, -8.020370)
+
+Sending to robot: move_to_j(31, 52, 42)
+
+Robot Feedback:
+  Actual Position (mm): (274.9538269042969, 165.20895385742188, -6.323296070098877, 31.0)
+  Actual Joints (deg): (31.00, 52.00, 42.00, 0.00)
+Target: (274.953827, 165.208954, -6.323296 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = 31.000°
+  Theta2 = 51.881°
+  Theta3 = 41.258°
+
+Joint Error vs Robot: 0.7511°
+
+============================================================
+
+
+============================================================
+Test 5
+============================================================
+
+Input Joint Angles:
+  Theta1 = 27°
+  Theta2 = 52°
+  Theta3 = 24°
+
+Forward Kinematics Result:
+  Position (mm): (307, 156, 31)
+  Position (raw): (307.605240, 156.732698, 31.338725)
+
+Sending to robot: move_to_j(27, 52, 24)
+
+Robot Feedback:
+  Actual Position (mm): (308.2248840332031, 157.04844665527344, 32.37955856323242, 27.0)
+  Actual Joints (deg): (27.00, 52.00, 24.00, 0.00)
+Target: (308.224884, 157.048447, 32.379559 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = 27.000°
+  Theta2 = 52.094°
+  Theta3 = 23.484°
+
+Joint Error vs Robot: 0.5242°
+
+============================================================
+
+Test 1
+
+Input Joint Angles:
+  Theta1 = 27°
+  Theta2 = 52°
+  Theta3 = 24°
+
+Forward Kinematics Result:
+  Position (mm): (300, 50, 100)
+
+Sending to robot: move_to(300, 50, 100, 0)
+
+Robot Feedback:
+  Actual Position (mm): (300.000, 50.000, 100.000, 0.000)
+  Actual Joints (deg): (9.46, 26.75, 13.27, -9.46)
+INVERSE KINEMATICS - Single Solution Check
+Target (from robot): (300.000, 50.000, 100.000 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = 9.462°
+  Theta2 = 26.947°
+  Theta3 = 12.989°
+
+Joint Error vs Robot: 0.3439°
+
+============================================================
+
+Test 2
+
+Input Joint Angles:
+  Theta1 = 27°
+  Theta2 = 52°
+  Theta3 = 24°
+
+Forward Kinematics Result:
+  Position (mm): (280, -195, 15)
+
+Sending to robot: move_to(280, -195, 15, 0)
+
+Robot Feedback:
+  Actual Position (mm): (280.000, -195.000, 15.000, 0.000)
+  Actual Joints (deg): (-34.85, 53.46, 30.01, 34.85)
+INVERSE KINEMATICS - Single Solution Check
+Target (from robot): (280.000, -195.000, 15.000 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = -34.854°
+  Theta2 = 53.603°
+  Theta3 = 29.563°
+
+Joint Error vs Robot: 0.4671°
+
+============================================================
+
+Test 3
+
+Input Joint Angles:
+  Theta1 = 27°
+  Theta2 = 52°
+  Theta3 = 24°
+
+Forward Kinematics Result:
+  Position (mm): (35, 270, -33)
+
+Sending to robot: move_to(35, 270, -33, 0)
+
+Robot Feedback:
+  Actual Position (mm): (35.000, 270.000, -33.000, 0.000)
+  Actual Joints (deg): (82.61, 49.01, 63.37, -82.61)
+INVERSE KINEMATICS - Single Solution Check
+Target (from robot): (35.000, 270.000, -33.000 mm)
+
+Inverse Kinematics Solution:
+  Theta1 = 82.614°
+  Theta2 = 48.390°
+  Theta3 = 62.136°
+
+Joint Error vs Robot: 1.3770°
+
+============================================================
+
+Test sequence completed!
